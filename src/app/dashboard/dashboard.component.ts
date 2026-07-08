@@ -1,8 +1,9 @@
 import { Component, OnInit } from '@angular/core';
 import { DashboardType } from 'src/types/dashboard.types'
 import { BackendService } from 'src/app/services/backend.service';
-import { Chart, registerables } from 'node_modules/chart.js'
+import { Chart, registerables } from 'chart.js'
 @Component({
+  standalone: false,
   selector: 'app-dashboard',
   templateUrl: './dashboard.component.html',
   styleUrls: ['./dashboard.component.css']
