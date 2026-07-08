@@ -5,6 +5,7 @@ import { formatNumber } from '@angular/common';
 
 @Component({
   selector: 'app-products-list',
+  standalone: false,
   templateUrl: './products-list.component.html',
   styleUrls: ['./products-list.component.css']
 })
